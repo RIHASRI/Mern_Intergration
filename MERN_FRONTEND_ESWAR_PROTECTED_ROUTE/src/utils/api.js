@@ -1,1 +1,2 @@
-export const API="http://localhost:5000/sleeping";
+export const API_BASE = "http://localhost:5000";
+export const API = `${API_BASE}/sleeping`;
